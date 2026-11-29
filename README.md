@@ -1,4 +1,4 @@
-# gyanmishra.github.io
+# [gyanmishra.github.io](https://gyanmishra.github.io)
 
 Personal website, built from [`markdown-site/`](markdown-site/): a minimal pandoc site based on
 [markdownhomepage](https://github.com/markdownhomepage/markdownhomepage.github.io).
