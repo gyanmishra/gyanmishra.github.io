@@ -1,0 +1,74 @@
+---
+title: Blogs
+description: "Writing by Gyan Prakash Mishra on bioinformatics, genomics, and computational biology."
+---
+
+<!--
+HOW THIS PAGE IS ORGANIZED
+- "## Heading"  = a section (also add it to the Contents list below).
+- "### Heading" = a subsection inside that section.
+- Under a subsection, add one line per post, newest first:
+    - 2026-11-28 · [Post title](/p/short-name.html)
+- To start a post, copy p/blog-template.md to p/<short-name>.md.
+- Delete the "*No posts yet.*" line once a subsection has a post.
+-->
+
+**Contents:** [Genomics & epigenomics](#genomics-epigenomics) · [Computational methods](#computational-methods) · [Tools & tips](#tools-tips) · [Research notes](#research-notes)
+
+## Genomics & epigenomics
+
+### Single-cell RNA-seq
+
+*No posts yet.*
+
+### Bulk RNA-seq
+
+- 2026-11-28 · [Post title goes here](/p/blog-template.html) (template post)
+
+### Chromatin profiling (ChIP-seq, CUT&RUN, CUT&Tag, ATAC-seq)
+
+*No posts yet.*
+
+### DNA methylation
+
+*No posts yet.*
+
+## Computational methods
+
+### Pipelines & workflows
+
+*No posts yet.*
+
+### Machine learning
+
+*No posts yet.*
+
+### Pangenomes & variant calling
+
+*No posts yet.*
+
+## Tools & tips
+
+### R & Bioconductor
+
+*No posts yet.*
+
+### Python
+
+*No posts yet.*
+
+### HPC & cloud computing
+
+*No posts yet.*
+
+## Research notes
+
+### Gene regulation
+
+*No posts yet.*
+
+### Paper summaries
+
+*No posts yet.*
+
+[Back home](/)

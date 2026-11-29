@@ -6,8 +6,9 @@ Personal website, built from [`markdown-site/`](markdown-site/): a minimal pando
 
 ## Markdown site
 
-Edit `index.md`, `p/*.md`, and `site.yaml`. Every `.md` in `p/` is published; `drafts/` is not
-(the blog pages live there until they are ready: move them back to `p/` and re-add the Blogs button in `index.md`).
+Edit `index.md`, `p/*.md`, and `site.yaml`. Every `.md` in `p/` is published. To keep a page
+unpublished, store it in a folder outside `p/` (for example `drafts/`). New blog posts start from
+`p/blog-template.md` and are listed in `p/blogs.md`.
 
 Preview locally:
 

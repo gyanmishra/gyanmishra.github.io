@@ -10,6 +10,9 @@ links:
   - label: Publications
     url: "/p/publications.html"
     internal: true
+  - label: Blogs
+    url: "/p/blogs.html"
+    internal: true
   - label: GitHub
     url: "https://github.com/gyanmishra"
   - label: LinkedIn
