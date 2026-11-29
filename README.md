@@ -1,4 +1,4 @@
-# [gyanmishra.github.io](https://gyanmishra.github.io)
+## https://gyanmishra.github.io
 
 Personal website, built from [`markdown-site/`](markdown-site/): a minimal pandoc site based on
 [markdownhomepage](https://github.com/markdownhomepage/markdownhomepage.github.io).
@@ -16,3 +16,11 @@ cd markdown-site
 make            # needs pandoc: brew install pandoc
 open index.html
 ```
+
+## Publishing changes
+
+```sh
+./publish.sh "Describe what you changed"
+```
+
+Builds the site to check for errors, commits everything, pushes to GitHub, and waits for the deploy to finish.
