@@ -15,6 +15,7 @@ HOW THIS PAGE IS ORGANIZED
 
 **Contents:** [Genomics & epigenomics](#genomics-epigenomics) · [Computational methods](#computational-methods) · [Tools & tips](#tools-tips) · [Research notes](#research-notes)
 
+<!--
 ## Genomics & epigenomics
 
 ### Single-cell RNA-seq
@@ -72,3 +73,4 @@ HOW THIS PAGE IS ORGANIZED
 *No posts yet.*
 
 [Back home](/)
+-->
