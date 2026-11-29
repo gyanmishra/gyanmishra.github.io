@@ -1,0 +1,11 @@
+.DS_Store
+
+# Old Hugo site: kept locally only, not on GitHub
+hugo-site/
+.gitmodules
+
+# pandoc build output (markdown-site/, built by GitHub Actions)
+markdown-site/index.html
+markdown-site/p/*.html
+markdown-site/sitemap.xml
+markdown-site/_site/
