@@ -13,7 +13,16 @@ HOW THIS PAGE IS ORGANIZED
 - Delete the "*No posts yet.*" line once a subsection has a post.
 -->
 
-**Contents:** [Genomics & epigenomics](#genomics-epigenomics) · [Computational methods](#computational-methods) · [Tools & tips](#tools-tips) · [Research notes](#research-notes)
+<!-- Restore these Contents links when the sections below are uncommented:
+[Genomics & epigenomics](#genomics-epigenomics) · [Computational methods](#computational-methods) · [Tools & tips](#tools-tips) · [Research notes](#research-notes) ·
+-->
+**Contents:** [Books](#books)
+
+## Books
+
+1. [THE SELFISH GENE]{.underline} by Richard Dawkins
+2. [A CRACK IN CREATION Gene Editing and the Unthinkable Power to Control Evolution]{.underline} by Jennifer A. Doudna, Samuel H. Sternberg
+3. [Sapiens: A Brief History of Humankind]{.underline} by Yuval Noah Harari
 
 <!--
 ## Genomics & epigenomics
