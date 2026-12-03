@@ -23,6 +23,7 @@ HOW THIS PAGE IS ORGANIZED
 1. [THE SELFISH GENE]{.underline} by Richard Dawkins
 2. [A CRACK IN CREATION Gene Editing and the Unthinkable Power to Control Evolution]{.underline} by Jennifer A. Doudna, Samuel H. Sternberg
 3. [Sapiens: A Brief History of Humankind]{.underline} by Yuval Noah Harari
+4. [The Organized Mind: Thinking Straight in the Age of Information Overload]{.underline} by Daniel Levitin
 
 <!--
 ## Genomics & epigenomics
