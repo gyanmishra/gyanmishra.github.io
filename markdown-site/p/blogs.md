@@ -27,6 +27,7 @@ HOW THIS PAGE IS ORGANIZED
 5. [Rich Dad Poor Dad]{.underline} by Robert Kiyosaki and Sharon Lechter
 
 [Your Name in Landsat](https://science.nasa.gov/specials/your-name-in-landsat/?img1=g_6&img2=y_2&img3=a_8&img4=n_2)
+
 <a href="https://science.nasa.gov/specials/your-name-in-landsat/?img1=g_6&img2=y_2&img3=a_8&img4=n_2" target="_blank" rel="noopener" style="display:flex;gap:4px">
 <img src="/files/landsat/g_6.jpg" alt="G" style="width:25%;height:150px;object-fit:cover">
 <img src="/files/landsat/y_2.jpg" alt="Y" style="width:25%;height:150px;object-fit:cover">
