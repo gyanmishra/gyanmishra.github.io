@@ -1,5 +1,5 @@
 ---
-title: "Post title goes here"
+title: ""
 description: "One-sentence summary of the post, used in search results and link previews."
 ---
 

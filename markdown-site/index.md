@@ -22,6 +22,6 @@ links:
     internal: true
 ---
 
-I'm a computational biologist with a background in bioinformatics and genomics. I work with multi-omics data, including single-cell and bulk transcriptomes, ChIP-seq, CUT&RUN, CUT&Tag, and DNA methylation.
+I'm a computational biologist with a background in bioinformatics and genomics. I work with multi-omics data, including single-cell and bulk transcriptomes, chromatin based assay e.g. ChIP-seq/CUT&RUN/CUT&Tag, DNA methylation, etc. 
 
 Lately I've been exploring pangenome approaches for variant identification from whole-exome data, and building machine learning models to classify brain tumors from DNA methylation profiles.
