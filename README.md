@@ -25,3 +25,5 @@ open index.html
 ```
 
 Builds the site to check for errors, commits everything, pushes to GitHub, and waits for the deploy to finish.
+
+[Inspired by ](https://blog.stephenturner.us/p/personal-website?utm_source=post-email-title&publication_id=161890&post_id=219405308&utm_campaign=email-post-title&isFreemail=true&r=2x2wo5&triedRedirect=true)
